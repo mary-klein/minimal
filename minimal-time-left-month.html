@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap" rel="stylesheet">
 
-    <title>Time Left in 2026</title>
+    <title>Time Left in 2027</title>
     <style>
         body {
             text-align: center;
@@ -47,7 +47,7 @@
         }
 
         #days {
-            background-color: #dfe4ef;
+            background-color: #c8aedb;
         }
 
         #hours, #minutes {
@@ -76,7 +76,7 @@
             <span class="number" id="minutesNumber">0</span>
             <span class="title">minutes</span>
         </div>
-        <div class="time-left-text">Time Left in 2026</div>  <!-- Colocamos o texto aqui -->
+        <div class="time-left-text">Time Left in 2027</div>  <!-- Colocamos o texto aqui -->
     </div>
 
 <script>
@@ -104,7 +104,7 @@
         }
         else if (distance2 > 0) {
             clearInterval(timer);
-            document.getElementById("counter").innerHTML = "<h2>2026 Didn't Start yet!</h2>";
+            document.getElementById("counter").innerHTML = "<h2>2027 Didn't Start yet!</h2>";
             return;
         }
         
@@ -118,7 +118,7 @@
     }
 
     timer = setInterval(showRemaining, 1);
-    CountDownTimer("01/01/2027 00:00 AM");
+    CountDownTimer("01/01/2028 00:00 AM");
 </script>
 
 </body>
